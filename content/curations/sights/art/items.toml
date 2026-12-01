@@ -1021,3 +1021,75 @@ artist = "G.R. Santosh"
 title = "Untitled"
 source = "https://www.mutualart.com/Artwork/Untitled/4A05ED3F7D4ADDCE"
 file = "images/neo-tantric-grsantosh-1712ant-34845-big.jpg"
+
+[[item]]
+id = "claire-russell-tree-roots-over-frozen-shore"
+group = "Claire Russell"
+artist = "Claire Russell"
+title = "Tree with roots spilling over a frozen shore (title not found)"
+source = "https://www.instagram.com/journaia/"
+file = "images/claire-russell-tree-roots-over-frozen-shore.jpg"
+
+[[item]]
+id = "claire-russell-tree-and-bird-at-sunset-cliff"
+group = "Claire Russell"
+artist = "Claire Russell"
+title = "Bare tree and bird on a cliff at sunset (title not found)"
+source = "https://www.instagram.com/journaia/"
+file = "images/claire-russell-tree-and-bird-at-sunset-cliff.jpg"
+
+[[item]]
+id = "claire-russell-tree-and-moon-on-dripping-shore"
+group = "Claire Russell"
+artist = "Claire Russell"
+title = "Tree, moon and bird on a dripping shoreline (title not found)"
+source = "https://www.instagram.com/journaia/"
+file = "images/claire-russell-tree-and-moon-on-dripping-shore.jpg"
+
+[[item]]
+id = "claire-russell-island-in-sweeping-colour"
+group = "Claire Russell"
+artist = "Claire Russell"
+title = "Dark island in sweeping pink and teal (title not found)"
+source = "https://www.instagram.com/journaia/"
+file = "images/claire-russell-island-in-sweeping-colour.jpg"
+
+[[item]]
+id = "claire-russell-figure-on-beach-under-moon"
+group = "Claire Russell"
+artist = "Claire Russell"
+title = "Lone figure on a pink beach under the moon (title not found)"
+source = "https://www.instagram.com/journaia/"
+file = "images/claire-russell-figure-on-beach-under-moon.jpg"
+
+[[item]]
+id = "claire-russell-crow-on-crystal-cliff"
+group = "Claire Russell"
+artist = "Claire Russell"
+title = "Crow on a crystal cliff above and below the waterline (title not found)"
+source = "https://www.instagram.com/journaia/"
+file = "images/claire-russell-crow-on-crystal-cliff.jpg"
+
+[[item]]
+id = "claire-russell-crow-on-floating-glass-path"
+group = "Claire Russell"
+artist = "Claire Russell"
+title = "Crow at the end of a floating glass path (title not found)"
+source = "https://www.instagram.com/journaia/"
+file = "images/claire-russell-crow-on-floating-glass-path.jpg"
+
+[[item]]
+id = "claire-russell-lighthouse-between-two-skies"
+group = "Claire Russell"
+artist = "Claire Russell"
+title = "Lighthouse between two skies (title not found)"
+source = "https://www.instagram.com/journaia/"
+file = "images/claire-russell-lighthouse-between-two-skies.jpg"
+
+[[item]]
+id = "claire-russell-crow-on-sheared-headland"
+group = "Claire Russell"
+artist = "Claire Russell"
+title = "Crow on a sheared headland (title not found)"
+source = "https://www.instagram.com/journaia/"
+file = "images/claire-russell-crow-on-sheared-headland.jpg"
