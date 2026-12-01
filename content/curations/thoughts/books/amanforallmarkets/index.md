@@ -1,6 +1,6 @@
 +++
 title = "A Man for All Markets"
-date = 2026-11-25
+date = 2022-08-01
 description = "Edward O. Thorp on blackjack, Wall Street and why you should be the market rather than try to beat it"
 card = "cover.jpg"
 +++
