@@ -1,6 +1,6 @@
 +++
 title = "Music The Brain and Ecstacy"
-date = 2022-08-15
+date = 2014-01-01
 description = "One of the best books out there on music and cognition, and a riviting read by Robert Jourdain"
 card = "musicthebrainandecstacy.jpeg"
 +++
