@@ -42,6 +42,8 @@ Three groups of four gives twelve energies, numbered from E12 at the bottom to E
 | E11 | Directed | Mechanical | − + |
 | E12 | Dispersed (heat) | Mechanical | − − |
 
+![Bennett's twelve energies, from E1 Transcendent to E12 Dispersive](cover.jpg)
+
 ---
 
 ## Group 1: Mechanical energies (E12 to E9)
