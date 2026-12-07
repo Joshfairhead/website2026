@@ -2,7 +2,8 @@
 title = "Bennett's Ideal Society: The Twelve Terms"
 date = 2026-12-07
 description = "A summary of J.G. Bennett's dodecad of an ideal human society, from The Dramatic Universe Vol. III"
-card = "cover.jpg"
+card = "12LevelsOfSociety.png"
+banner = "12LevelsOfSociety.png"
 toc = true
 +++
 
