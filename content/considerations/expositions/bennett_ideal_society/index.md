@@ -22,18 +22,18 @@ Bennett calls the dodecad a "triad of tetrads", the structure in which Will (the
 
 | No. | Sub-group | Group | Role in the tetrad |
 |---|---|---|---|
-| 12 | Messengers | Psychoteleios | Motivational (goal) |
-| 11 | Prophets | Psychoteleios | Instrumental (directive) |
-| 10 | Saints | Psychoteleios | Instrumental (operative) |
-| 9 | Guides | Psychoteleios | Motivational (ground) |
-| 8 | Initiates | Psychokinetic | Motivational (goal) |
-| 7 | Counsellors | Psychokinetic | Instrumental (directive) |
-| 6 | Specialists | Psychokinetic | Instrumental (operative) |
-| 5 | Candidates | Psychokinetic | Motivational (ground) |
-| 4 | Leaders | Psychostatic | Motivational (goal) |
-| 3 | Craftsmen | Psychostatic | Instrumental (directive) |
-| 2 | Producers | Psychostatic | Instrumental (operative) |
 | 1 | Dependents | Psychostatic | Motivational (ground) |
+| 2 | Producers | Psychostatic | Instrumental (operative) |
+| 3 | Craftsmen | Psychostatic | Instrumental (directive) |
+| 4 | Leaders | Psychostatic | Motivational (goal) |
+| 5 | Candidates | Psychokinetic | Motivational (ground) |
+| 6 | Specialists | Psychokinetic | Instrumental (operative) |
+| 7 | Counsellors | Psychokinetic | Instrumental (directive) |
+| 8 | Initiates | Psychokinetic | Motivational (goal) |
+| 9 | Guides | Psychoteleios | Motivational (ground) |
+| 10 | Saints | Psychoteleios | Instrumental (operative) |
+| 11 | Prophets | Psychoteleios | Instrumental (directive) |
+| 12 | Messengers | Psychoteleios | Motivational (goal) |
 
 ---
 
