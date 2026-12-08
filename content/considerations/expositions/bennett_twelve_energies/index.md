@@ -3,6 +3,7 @@ title = "Bennett's Twelve Energies"
 date = 2026-12-07
 description = "A summary of J.G. Bennett's scale of energies, from The Dramatic Universe Vol. II and Energies: Material, Vital, Cosmic"
 card = "cover.jpg"
+banner = "cover.jpg"
 toc = true
 +++
 
@@ -41,8 +42,6 @@ Three groups of four gives twelve energies, numbered from E12 at the bottom to E
 | E10 | Cohesive (connected) | Mechanical | + − |
 | E11 | Directed | Mechanical | − + |
 | E12 | Dispersed (heat) | Mechanical | − − |
-
-![Bennett's twelve energies, from E1 Transcendent to E12 Dispersive](cover.jpg)
 
 ---
 
