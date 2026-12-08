@@ -93,6 +93,6 @@ Three groups of four gives twelve energies, numbered from E12 at the bottom to E
 
 <!-- MY TAKE: Josh's own reflections go here, under a "## My take" heading, before the notes and source line. -->
 
-*\* Cohesive and Directed: this page follows the numbering of the Energies lectures (E12 dispersed, E11 directed, E10 cohesive, E9 plastic). In The Dramatic Universe Vol. III, ch. 39, Bennett revised this and swapped E10 and E11, so that his canon aligns with Systematics and its levels of organisation.*
+*\* Cohesive and Directed: this page follows the order Bennett gave in The Dramatic Universe Vol. II (1961) and kept in his Energies lectures (published 1964): E12 dispersed, E11 directed, E10 cohesive, E9 plastic. In the five years between Vol. II and Vol. III (1966) he worked on Systematics in its own right, and in Vol. III, ch. 39, he revised the scale to bring his canon into line with its levels of organisation, placing directed energy (E10) above cohesive energy (E11).*
 
 *Sources: J.G. Bennett, The Dramatic Universe, Vol. II, ch. 32 (12.32.3 to 12.32.7); Vol. III, ch. 39; Energies: Material, Vital, Cosmic, Tables 1 to 5.*
