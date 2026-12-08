@@ -39,8 +39,8 @@ Three groups of four gives twelve energies, numbered from E12 at the bottom to E
 | E7 | Vital | Vital | − + |
 | E8 | Constructive | Vital | − − |
 | E9 | Plastic | Mechanical | + + |
-| E10 | Cohesive (connected) | Mechanical | + − |
-| E11 | Directed | Mechanical | − + |
+| E10 | Cohesive (connected)\* | Mechanical | + − |
+| E11 | Directed\* | Mechanical | − + |
 | E12 | Dispersed (heat) | Mechanical | − − |
 
 ---
@@ -52,8 +52,8 @@ Three groups of four gives twelve energies, numbered from E12 at the bottom to E
 **The four energies**
 
 12. **Dispersed energy (heat).** Random thermal motion with no shape or organization. The foundation of our physical existence: the body is first of all a heat engine.
-11. **Directed energy.** Motion, gravitation, electricity and magnetism. It goes towards something but doesn't hold together in any pattern. In the body it is the motive power of muscles and pumps.
-10. **Cohesive energy.** Everything that holds things together, including chemical bonding. Something is always shared in it. It lets things be what they are: bone to be bone, a table to be a table. Sensations generally depend on it.
+11. **Directed energy.**\* Motion, gravitation, electricity and magnetism. It goes towards something but doesn't hold together in any pattern. In the body it is the motive power of muscles and pumps.
+10. **Cohesive energy.**\* Everything that holds things together, including chemical bonding. Something is always shared in it. It lets things be what they are: bone to be bone, a table to be a table. Sensations generally depend on it.
 9. **Plastic energy.** Able to change shape without losing coherence: elasticity, rigidity, the liquid state. It adapts the body to change. The highest energy possible without life.
 
 ---
@@ -93,6 +93,6 @@ Three groups of four gives twelve energies, numbered from E12 at the bottom to E
 
 <!-- MY TAKE: Josh's own reflections go here, under a "## My take" heading, before the notes and source line. -->
 
-*Numbering note: the Energies lectures number the mechanical group E12 dispersed, E11 directed, E10 cohesive, E9 plastic, which is used here. DU3 ch. 39 swaps E10 and E11.*
+*\* Cohesive and Directed: this page follows the numbering of the Energies lectures (E12 dispersed, E11 directed, E10 cohesive, E9 plastic). In The Dramatic Universe Vol. III, ch. 39, Bennett revised this and swapped E10 and E11, so that his canon aligns with Systematics and its levels of organisation.*
 
 *Sources: J.G. Bennett, The Dramatic Universe, Vol. II, ch. 32 (12.32.3 to 12.32.7); Vol. III, ch. 39; Energies: Material, Vital, Cosmic, Tables 1 to 5.*
