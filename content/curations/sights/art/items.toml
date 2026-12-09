@@ -1093,3 +1093,179 @@ artist = "Claire Russell"
 title = "Crow on a sheared headland (title not found)"
 source = "https://www.instagram.com/journaia/"
 file = "images/claire-russell-crow-on-sheared-headland.jpg"
+
+[[item]]
+id = "robert-smithson-spiral-jetty-gorgoni-aerial"
+group = "Robert Smithson"
+artist = "Robert Smithson (photo: Gianfranco Gorgoni)"
+title = "Spiral Jetty, aerial view"
+source = "https://holtsmithsonfoundation.org/spiral-jetty"
+file = "images/robert-smithson-spiral-jetty-gorgoni-aerial.jpg"
+
+[[item]]
+id = "robert-smithson-spiral-jetty-gorgoni-overhead"
+group = "Robert Smithson"
+artist = "Robert Smithson (photo: Gianfranco Gorgoni)"
+title = "Spiral Jetty, from above"
+source = "https://holtsmithsonfoundation.org/spiral-jetty"
+file = "images/robert-smithson-spiral-jetty-gorgoni-overhead.jpg"
+
+[[item]]
+id = "robert-smithson-spiral-jetty-martinelli"
+group = "Robert Smithson"
+artist = "Robert Smithson (photo: Tom Martinelli)"
+title = "Spiral Jetty, from the shore"
+source = "https://holtsmithsonfoundation.org/spiral-jetty"
+file = "images/robert-smithson-spiral-jetty-martinelli.jpg"
+
+[[item]]
+id = "robert-smithson-spiral-jetty-uibel"
+group = "Robert Smithson"
+artist = "Robert Smithson (photo: Charles Uibel)"
+title = "Spiral Jetty, Great Salt Lake"
+source = "https://holtsmithsonfoundation.org/spiral-jetty"
+file = "images/robert-smithson-spiral-jetty-uibel.jpg"
+
+[[item]]
+id = "walter-de-maria-lightning-field-sunset-southwest"
+group = "Walter De Maria"
+artist = "Walter De Maria (photo: John Cliett)"
+title = "The Lightning Field, sunset from the southwest"
+source = "https://gagosian.com/quarterly/2021/03/26/essay-day-life-lightning-field/"
+file = "images/walter-de-maria-lightning-field-sunset-southwest.jpg"
+
+[[item]]
+id = "walter-de-maria-lightning-field-sunset-west"
+group = "Walter De Maria"
+artist = "Walter De Maria (photo: John Cliett)"
+title = "The Lightning Field, sunset from the west"
+source = "https://gagosian.com/quarterly/2021/03/26/essay-day-life-lightning-field/"
+file = "images/walter-de-maria-lightning-field-sunset-west.jpg"
+
+[[item]]
+id = "walter-de-maria-lightning-field-entire-field"
+group = "Walter De Maria"
+artist = "Walter De Maria (photo: John Cliett)"
+title = "The Lightning Field, entire field from the northwest"
+source = "https://gagosian.com/quarterly/2021/03/26/essay-day-life-lightning-field/"
+file = "images/walter-de-maria-lightning-field-entire-field.jpg"
+
+[[item]]
+id = "walter-de-maria-lightning-field-pole-base"
+group = "Walter De Maria"
+artist = "Walter De Maria (photo: John Cliett)"
+title = "The Lightning Field, pole base"
+source = "https://gagosian.com/quarterly/2021/03/26/essay-day-life-lightning-field/"
+file = "images/walter-de-maria-lightning-field-pole-base.jpg"
+
+[[item]]
+id = "james-turrell-roden-crater-sunset"
+group = "James Turrell"
+artist = "James Turrell (photo: Florian Holzherr)"
+title = "Roden Crater, sunset"
+source = "https://www.pacegallery.com/journal/support-light/"
+file = "images/james-turrell-roden-crater-sunset.jpg"
+
+[[item]]
+id = "james-turrell-roden-crater-alpha-east-tunnel"
+group = "James Turrell"
+artist = "James Turrell (photo: Florian Holzherr)"
+title = "Roden Crater, Alpha (East) Tunnel"
+source = "https://rodencrater.com/spaces/all/"
+file = "images/james-turrell-roden-crater-alpha-east-tunnel.jpg"
+
+[[item]]
+id = "james-turrell-roden-crater-east-portal"
+group = "James Turrell"
+artist = "James Turrell (photo: Florian Holzherr)"
+title = "Roden Crater, East Portal"
+source = "https://rodencrater.com/spaces/all/"
+file = "images/james-turrell-roden-crater-east-portal.jpg"
+
+[[item]]
+id = "james-turrell-roden-crater-sun-moon-chamber"
+group = "James Turrell"
+artist = "James Turrell (photo: Florian Holzherr)"
+title = "Roden Crater, Sun and Moon Chamber"
+source = "https://rodencrater.com/spaces/all/"
+file = "images/james-turrell-roden-crater-sun-moon-chamber.jpg"
+
+[[item]]
+id = "michael-heizer-city-1"
+group = "Michael Heizer"
+artist = "Michael Heizer (photo: Ben Blackwell, Triple Aught Foundation)"
+title = "City, 45°, 90°, 180°"
+source = "https://www.wallpaper.com/art/michael-heizer-city-nevada"
+file = "images/michael-heizer-city-1.jpg"
+
+[[item]]
+id = "michael-heizer-city-2"
+group = "Michael Heizer"
+artist = "Michael Heizer (photo: Ben Blackwell and Eric Piasecki, Triple Aught Foundation)"
+title = "City, aerial view of the mounds"
+source = "https://www.wallpaper.com/art/michael-heizer-city-nevada"
+file = "images/michael-heizer-city-2.jpg"
+
+[[item]]
+id = "michael-heizer-city-3"
+group = "Michael Heizer"
+artist = "Michael Heizer (photo: Ben Blackwell and Eric Piasecki, Triple Aught Foundation)"
+title = "City, ground view"
+source = "https://www.wallpaper.com/art/michael-heizer-city-nevada"
+file = "images/michael-heizer-city-3.jpg"
+
+[[item]]
+id = "michael-heizer-city-4"
+group = "Michael Heizer"
+artist = "Michael Heizer (photo: Ben Blackwell and Eric Piasecki, Triple Aught Foundation)"
+title = "City, aerial view of the avenues"
+source = "https://www.wallpaper.com/art/michael-heizer-city-nevada"
+file = "images/michael-heizer-city-4.jpg"
+
+[[item]]
+id = "michael-heizer-city-5"
+group = "Michael Heizer"
+artist = "Michael Heizer (photo: Ben Blackwell and Eric Piasecki, Triple Aught Foundation)"
+title = "City, view across the site"
+source = "https://www.wallpaper.com/art/michael-heizer-city-nevada"
+file = "images/michael-heizer-city-5.jpg"
+
+[[item]]
+id = "charles-ross-star-axis-solar-pyramid"
+group = "Charles Ross"
+artist = "Charles Ross (Charles Ross Studio)"
+title = "Star Axis, Solar Pyramid"
+source = "https://charlesrossstudio.com/star-axis"
+file = "images/charles-ross-star-axis-solar-pyramid.jpg"
+
+[[item]]
+id = "charles-ross-star-axis-star-tunnel-entrance"
+group = "Charles Ross"
+artist = "Charles Ross (Charles Ross Studio)"
+title = "Star Axis, looking north to the Star Tunnel"
+source = "https://charlesrossstudio.com/star-axis"
+file = "images/charles-ross-star-axis-star-tunnel-entrance.jpg"
+
+[[item]]
+id = "charles-ross-star-axis-looking-up-star-tunnel"
+group = "Charles Ross"
+artist = "Charles Ross (Charles Ross Studio)"
+title = "Star Axis, up the Star Tunnel"
+source = "https://charlesrossstudio.com/star-axis"
+file = "images/charles-ross-star-axis-looking-up-star-tunnel.jpg"
+
+[[item]]
+id = "charles-ross-star-axis-hour-chamber"
+group = "Charles Ross"
+artist = "Charles Ross (Charles Ross Studio)"
+title = "Star Axis, Hour Chamber"
+source = "https://charlesrossstudio.com/star-axis"
+file = "images/charles-ross-star-axis-hour-chamber.jpg"
+
+[[item]]
+id = "charles-ross-star-axis-star-trails"
+group = "Charles Ross"
+artist = "Charles Ross (Charles Ross Studio)"
+title = "Star Axis, star trails around Polaris"
+source = "https://charlesrossstudio.com/star-axis"
+file = "images/charles-ross-star-axis-star-trails.jpg"
