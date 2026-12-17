@@ -18,9 +18,7 @@ Under this there is a sense of a deeper patterning, one that offers an order I h
 
 ## The triangle
 
-The pattern seems relational, with the triad as its basic building block. Connected entities commute and disconnected ones generally do not, *unless I am in the process of connecting them*, at which point they seem to swap poles or patterns with each other.
-
-If I have pattern A with person A, and pattern B with person B, then by connecting them person A takes on pattern B and person B takes on pattern A.
+The pattern seems relational, with the triangle as its basic building block. People who are connected pass patterns between them, and people who aren't generally don't, until they're connected through a third party. At that point the patterns each had with the one connecting them seem to swap, each taking on the other's.
 
 Perhaps this is how one is meant to shovel the manure, since connecting entities shifts the pattern. This has implications for intentional transformation as a form of cosmic stewardship, or dharma art: recognising the mechanism allows us to weave our webs wisely.
 
