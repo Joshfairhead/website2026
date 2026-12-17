@@ -24,7 +24,7 @@ Perhaps this is how one is meant to shovel the manure, since connecting entities
 
 ## A running hypothesis
 
-My current hypothesis is that if I wish to move some accidental or incidental patterning present in person A, I would introduce them to person B. While this may remedy the situation for person A, it may simply pass the buck on to person B, who should then perhaps be introduced to person C. That reordering would leave persons A and B clear of the pattern by passing it on to person C. This would probably need to continue until we are out of the scope of our concerns.
+My current hypothesis is this. If someone is carrying a pattern that isn't really theirs, something picked up by accident, introducing them to someone else may move it on. That can clear it for the first person, but it may simply pass the buck to the second, who might then need introducing to a third. Each new connection hands the pattern further along, and it would probably need to keep moving until it passes beyond the circle we're concerned with.
 
 Functionally speaking, the basic unit appears to be a commuting triangle. Used wisely to create relational rotations, it allows us to weave and maintain the patterns of our social fabric. This is probably mostly invisible work, but done well it would be quite satisfying, as it would let one clean the waters of the worlds we swim in, concentrating and removing waste, or 'psycho toxins'.
 
