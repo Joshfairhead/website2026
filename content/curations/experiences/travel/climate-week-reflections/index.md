@@ -16,7 +16,7 @@ His response was a cheery "much appreciated, are you still in London for LCAW? H
 
 Having travelled on Monday, I start Tuesday late and miss a breakfast event in Canary Wharf, before heading to the ExCeL to attend Reset Connect, which is mostly a collection of services and technologies being promoted. The most interesting and relevant to me is Open Cosmos, who run hyperspectral satellites that allow for various forms of inference.
 
-I've covered the whole event within a couple of hours and the Blue Earth opening night calls, so I head back to Shoreditch. I'm just on time it seems, and gladly so, as there appears to be something magical in the air. Different concentrations of energy shine from behind the eyes of the various participants: magnificent blues, shining greens, deep browns and piercing greys.
+I've covered the whole event within a couple of hours and the Blue Earth opening night calls, so I head back to Shoreditch. I'm just on time it seems, and gladly so, as there appears to be something magical in the air. Different concentrations of energy shine from behind the eyes of the various participants: magnificent blues, emerald greens, deep browns and piercing greys.
 
 Amongst the first people I meet is Ega, from Imperial College, who is working on a material grown from bacteria. We talk about blockchain and a bunch of other things before I move on, forgetting to get her LinkedIn or even her company name. I'm not here for business, nor pleasure; I'm here to figure out what structural collaboration and regeneration mean in a very deep sense.
 
