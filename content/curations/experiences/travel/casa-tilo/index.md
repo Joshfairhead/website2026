@@ -30,7 +30,7 @@ We talked of koans and the sound of one hand clapping, before encountering Danie
 
 Nine AM is breakfast and there is a check-in at nine thirty. The practice itself is mostly just for orientation and organisation, a synchronisation point that sets the daily rhythm. This first meeting is used to sort out crews for the week, and I'm paired with Jocelyn, Alex and Florencia. Technically Julian as well, though he missed the first meeting and had to leave by the second.
 
-We take a moment to sort out the logistics of when we crew (3pm-ish), and then get on with our days, which are basically light work interspersed with pool time, workshops and chores like cooking and cleaning. After a little work, I noticed someone doing circuits of the pool underwater with a kettlebell and decided that yes, this was the thing to do.
+We take a moment to sort out the logistics of when we crew (3pm-ish), and then get on with our days, which are basically light work interspersed with pool time, workshops and chores like cooking and cleaning. After a little work, I noticed Wicky doing circuits of the pool underwater with a kettlebell and decided that yes, this was the thing to do.
 
 The first workshop I attended was, I think, called 'Authentic Flow'. A video on its philosophy intrigued me, since it espoused receptivity as its main modality, which is almost the opposite of other 'sacred dances' I'm aware of that espouse affirmation. Yet they were extremely close in form, to the point where they seemed like two halves of an implicit whole.
 
