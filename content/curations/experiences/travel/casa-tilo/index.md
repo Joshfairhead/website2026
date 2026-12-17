@@ -40,7 +40,7 @@ We swap, and it feels like parenting a toddler in some way, 'floating' to interv
 
 We return and there's a calisthenics session led by Julian and Kate. I've missed the majority of it but join in anyway. It's tough for me, easy for them, and making it out the other side I realise I've practically no core strength. This session is somewhat bitter medicine.
 
-Dinner, and then workshops or whatever we like. One of the first was Mette's, a session on something like the authentic self, and afterwards I found that Florencia and Mette were doing some home workouts, specifically core-oriented ones, so I pulled up a mat to join them. Again, bitter medicine.
+Dinner, and then workshops or whatever we like. One of the first was Mette's, and afterwards I found that Florencia and Mette were doing some home workouts, specifically core-oriented ones, so I pulled up a mat to join them. Again, bitter medicine.
 
 ## The Rhythm of the Week
 
