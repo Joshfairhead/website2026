@@ -46,7 +46,7 @@ Dinner, and then workshops or whatever we like. I don't recall the workshop, but
 
 For me the week essentially repeated this form: gather for breakfast and check-in, do some computer work and swim until lunch, attend a workshop, crew time, back to work, swimming and exercise, and then dinner. After this, another workshop and then evening core work.
 
-The pool was basically a deceptive path back into fitness, used for stretching, underwater breath work and doing some laps. As far as gentle nudges go, picking up this habit has been a boon for me, and it was great to have some environmental motivation to get back on the horse.
+The pool was basically a deceptive path back into fitness, used for stretching, underwater breath work and doing some laps. As far as gentle nudges go, having some environmental motivation to get back on the horse was a real boon, and picking up the habit has been great for me.
 
 I have to admit that over the week I was mostly head down in this way, the opportunities for socialising presenting themselves around the pool and in the patterned protocols of the space: crew gatherings, shared chores, morning check-ins and communal eating. In this way the hosting was spot on. The container meant that interactions happened at the right pace, finding a relative balance between structure and process.
 
