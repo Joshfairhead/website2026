@@ -20,7 +20,7 @@ After a bit of date juggling to make a friend's 40th, I set off from Cork on the
 
 It's about 9pm at this stage, and a group of people have been here for a week or so, with a couple of folks like myself who arrived maybe a day or two before. There was a greeting ceremony that I had just missed, somewhat ironically, but folks were still knocking about, so I managed to make a few introductions before the circle disbanded. The first person I met was Alex, who I later ended up crewing with, followed by Doro, Fredrik and Murial.
 
-Although dinner was over, there was food left for me, which was really quite delicious: a mix of tofu and veg with tahini, if I remember correctly. This led to a kitchen conversation with Michael about sense-making modalities and intersubjective interpretations; he reminded me a lot of my friend Brian. A few others passed through while we talked, and eventually people were heading to bed.
+Although dinner was over, there was food left for me, which was really quite delicious: a mix of tofu and veg with tahini, if I remember correctly. This led to a kitchen conversation with Michael about sense-making modalities and intersubjective interpretations, during which we both had the uncanny sense of being reminded of someone we each knew in our separate worlds; for me, my friend Brian. A few others passed through while we talked, and eventually people were heading to bed.
 
 Still quite awake from my travels, I set about making a cup of tea, when Pietro introduced himself, asking what I needed to feel comfortable or at home here. Nothing in particular was missing, but I did need to consider it from another perspective, and said I'd like to sit for a cup of tea, to which he obliged me.
 
