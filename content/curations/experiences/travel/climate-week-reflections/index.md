@@ -73,3 +73,7 @@ I start to feel into what's next, moving about slowly until something takes. It 
 Finally we finish our conversation about the clay pipe, which is prehistoric: around 150,000 years old, predating the earliest known cave paintings by roughly 100,000 years. I get a short intro to Nuendo and am introduced to a guy working on tree sensing. At this point I'm allowed to leave by whatever is holding me captive, and am even politely kicked out by Pablo!
 
 The day is done. On the way back a girl asks for directions, so I help and send her on her way. I then realise I'd be better off going via Old Street station, so I end up passing her looking confused at a traffic light and walk her to the place she's searching for, dropping her off with someone who is presumably her date. Then I chill out and do some people watching before getting the Underground back home.
+
+## Closing Reflection
+
+Looking back, the week was less about business than about following whatever felt alive. Old contacts resurfaced, strangers wore familiar faces, and introductions either clicked or quietly didn't. Arriving with no agenda and letting spirit do the steering turned out to be a method of its own: not every connection will come to anything, but the ones that wanted to happen seemed to find a way.
