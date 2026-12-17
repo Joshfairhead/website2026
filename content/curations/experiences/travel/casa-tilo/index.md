@@ -83,3 +83,7 @@ This prompted further thoughts on cohabitation and self-governance, regarding th
   </g>
 </svg>
 </div>
+
+## Closing Reflection
+
+Looking back, most of the week was a kind of quiet helping: small acts of care passed around without much fuss. In the hallway there were postcards where people could leave each other little love letters, a thank you here, a hello there, a way of getting to know one another. It was quite cute in a way. On the final evening this came full circle, as we each wrote letters to everybody and slipped them into open envelopes, so that everyone left with a bundle of notes from each other.
