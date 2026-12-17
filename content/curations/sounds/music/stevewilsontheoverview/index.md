@@ -2,6 +2,8 @@
 title = "Steven Wilson: The Overview, Live"
 date = 2025-05-12
 description = "The Overview played in full at the London Palladium, 12 May 2025."
+card = "the-overview.jpg"
+banner = "the-overview.jpg"
 +++
 
 I first heard *The Overview* not long after it came out and thought it had some really interesting tunes on it. The video that came with it caught me even more. I'd passed it on to Darren, and when I ran into him and Maretta I suggested we all go and see it live. So I flew over from Lisbon for a long weekend in London.
