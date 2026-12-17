@@ -54,7 +54,7 @@ He returns with an alcohol-free mojito and suggests we start a trend of sitting 
 
 We're interrupted by Holly, who reminds me of a team leader from 2014, Polly. She has an outfit that is essentially a consortium of players in nature tech, a space that is apparently still being defined. After some discussion I offer to help with some of this, as it's an easy contribution to make and she has an interest in systems science.
 
-I see someone from Treeconomy and say hello, thinking of Jimmy, a friend who holds the Guinness world record for planting trees. His name is Harry and wow, what a weird composite whole; his face is a mixture of friends. The piercing grey eyes look exactly like Eva's when we first met, and the facial structure is similar, but morphed with my friend Russell's, along with his attitude.
+I see someone from Treeconomy and say hello, thinking of Jimmy, a friend who holds the Guinness world record for planting trees. His name is Harry and what an interesting composite whole; his face is a mixture of friends. The piercing grey eyes look exactly like Eva's when we first met, and the facial structure is similar, but morphed with my friend Russell's, along with his attitude.
 
 We're interrupted for a speech, after which I speak to the girl from Sand River, who reminds me of my brother's wife, Maeve. She's clearly making things up on the spot but having fun with it; a rep who loves her job. I'm introduced to a friend of hers and told they're both "kind of like Swiss Army knives" at their respective companies. I quip that they're "dangerous too, I bet", which catches her off guard for a moment before she glances at her friend, cracks up and lays claim to being "totally dangerous". Gas.
 
