@@ -10,7 +10,7 @@ After a rest in Exeter, staying with a friend and checking out the university, I
 
 He would turn up at the community calls I convened and champion visual facilitation as a method of alignment, which was how the sessions came to be facilitated. He also did a lot of work figuring out how to rescue some locked tokens for someone who had invested in the network's ICO but lost their wallet. Needless to say, when I saw him on LinkedIn I felt compelled to reach out and say thanks.
 
-His response was a cheery "much appreciated, are you still in London for LCAW? Here are a bunch of events you might wish to attend", followed by a well curated Luma calendar and two spreadsheets. Being only a couple of hours away, I decide I'll buy the ticket and take the ride. After trawling through the events I realise that most of the interesting talks are at Blue Earth, which is hosting two spaces at Protein Studios; funnily enough, the same place I attended an oration workshop the last time I was in London.
+His response was a cheery "much appreciated, are you still in London for LCAW? Here are a bunch of events you might wish to attend", followed by a well curated Luma calendar and two spreadsheets. Being only a couple of hours away, I decide I'll buy the ticket and take the ride. After trawling through the events I realise that most of the interesting talks are at Blue Earth, which is hosting two spaces at Protein Studios; synchronistically, the same place I attended an oration workshop the last time I was in London.
 
 ## Day One: Opening Night
 
