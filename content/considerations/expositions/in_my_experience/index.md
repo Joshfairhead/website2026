@@ -28,4 +28,4 @@ My current hypothesis is this. If someone is carrying a pattern that isn't reall
 
 Functionally speaking, the basic unit appears to be a commuting triangle. Used wisely to create relational rotations, it allows us to weave and maintain the patterns of our social fabric. This is probably mostly invisible work, but done well it would be quite satisfying, as it would let one clean the waters of the worlds we swim in, concentrating and removing waste, or 'psycho toxins'.
 
-Interesting, huh?
+For now it remains a working hypothesis, something to keep testing in my own experience, but it has already changed how I think about relationships and the introductions I make.
