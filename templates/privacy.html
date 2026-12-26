@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Privacy · {{ title }}{% endblock %}
+{% block meta %}<meta name="description" content="How the Contacts sync app handles data.">{% endblock %}
+{% block body %}
+<main class="page page--entry">
+  <header class="entry__head">
+    <h1 class="title">Privacy</h1>
+    <p class="entry__desc">How the Contacts sync app handles data.</p>
+    <p class="entry__meta">Last updated 26 December 2026</p>
+  </header>
+  <article class="prose">
+    <p>Contacts sync is a small personal app that keeps one person's Google Contacts and Fastmail contacts the same. It is run by {{ title }} for private use and isn't offered to the public.</p>
+    <h2>What it uses</h2>
+    <p>With the account owner's permission, it reads, adds, updates and deletes contacts and contact labels in that person's Google account. It uses this access only to keep the two address books matching.</p>
+    <h2>Where the data goes</h2>
+    <p>The app runs on the owner's own computer. Contact details pass only between Google, that computer and the owner's Fastmail account. They aren't sold, shared with anyone else, or used for advertising or to train AI models.</p>
+    <h2>What it keeps</h2>
+    <p>Sign-in details are kept in the computer's keychain. Sync records and backup copies of contacts stay on the owner's computer and backup drive until the owner deletes them.</p>
+    <h2>Stopping it</h2>
+    <p>The owner can remove the app's access at any time in their <a href="https://myaccount.google.com/connections">Google Account</a>.</p>
+    <h2>Questions</h2>
+    <p>Email <a href="mailto:{{ contact }}">{{ contact }}</a>.</p>
+    <p><a href="/">{{ host }}</a></p>
+  </article>
+</main>
+{% endblock %}

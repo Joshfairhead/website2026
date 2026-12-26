@@ -106,6 +106,7 @@ Copies are cached in `.cache/images/`, keyed by the original's content, and hard
 | Entry | Hero, title, date, reading time, optional ToC, body, breadcrumb back up |
 | Art | Masonry gallery with lightbox; filter chips by group; artist and source on each caption |
 | Music | Facet switch Artists / Albums / Tracks; artist cards link to artist pages; album and track records link out |
+| `/privacy` | Privacy page for personal apps (monolith only), linked from Google's consent screen |
 | 404 | Per site, with a link to root |
 
 Listings sort by date, newest first, by default. Client-side sort (date / title) and tag or facet filtering are progressive enhancements over a server-rendered list.

@@ -231,6 +231,15 @@ struct NotFoundPage<'a> {
     host: &'a str,
 }
 
+/// Privacy page for the owner's personal apps, linked from their consent screens.
+#[derive(Template)]
+#[template(path = "privacy.html")]
+struct PrivacyPage<'a> {
+    title: &'a str,
+    contact: &'a str,
+    host: &'a str,
+}
+
 #[derive(Template)]
 #[template(path = "listing.html")]
 struct ListingPage {
@@ -312,6 +321,12 @@ pub fn build(site: &Site, target: &Target, out: &Path) -> Result<PathBuf> {
             still: false,
         };
         write(&dir.join("index.html"), &page.render()?)?;
+        let privacy = PrivacyPage {
+            title: &tree.site.title,
+            contact: &tree.site.contact,
+            host: host_of(&tree.site.base_url),
+        };
+        write(&dir.join("privacy").join("index.html"), &privacy.render()?)?;
         for r in &site.content.recipients {
             let page = CardPage {
                 title: &tree.site.title,
