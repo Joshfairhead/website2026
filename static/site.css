@@ -1,15 +1,22 @@
 /* Website 2026. Tokens mirror the design system:
    https://claude.ai/artifact/6nFYsUWpdXBHbqCdVQjCAa */
+/* Fallbacks matched to the web fonts' widths and line boxes, so text stays put
+   when the web fonts arrive. Philosopher's is set a little under its average
+   match (96%) so "Josh Fairhead" stays on one line on the card. */
+@font-face { font-family: "Philosopher Fallback"; src: local("Arial"), local("Liberation Sans"); size-adjust: 92%; ascent-override: 97.82%; descent-override: 23.91%; line-gap-override: 0%; }
+@font-face { font-family: "Mulish Fallback"; src: local("Arial"), local("Liberation Sans"); size-adjust: 104.64%; ascent-override: 96.05%; descent-override: 23.89%; line-gap-override: 0%; }
+@font-face { font-family: "Mulish Fallback"; font-weight: 600; src: local("Arial Bold"), local("Liberation Sans Bold"); size-adjust: 98.42%; ascent-override: 102.11%; descent-override: 25.4%; line-gap-override: 0%; }
+@font-face { font-family: "Mulish Fallback"; font-style: italic; src: local("Arial Italic"), local("Liberation Sans Italic"); size-adjust: 104.64%; ascent-override: 96.05%; descent-override: 23.89%; line-gap-override: 0%; }
 :root {
   --surface-100: #ffffff; --surface-200: #fafafa; --surface-300: #eeeeee;
   --line: #e2e2e2; --ink: #171717; --muted: #5c5c5c;
   --curations: #157a3c; --considerations: #1d4ed8; --creations: #c0262d; --on-branch: #ffffff;
-  --font-display: Philosopher, "Trebuchet MS", sans-serif;
-  --font-body: Mulish, "Helvetica Neue", Arial, sans-serif;
+  --font-display: Philosopher, "Philosopher Fallback", "Trebuchet MS", sans-serif;
+  --font-body: Mulish, "Mulish Fallback", "Helvetica Neue", Arial, sans-serif;
   --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px;
   --space-5: 24px; --space-6: 32px; --space-7: 48px; --space-8: 64px;
   --radius-sm: 4px; --radius-md: 6px; --radius-lg: 16px; --radius-pill: 999px;
-  --measure: 65ch; --card-min: 260px; --page-max: 1200px;
+  --measure: 34em; --card-min: 260px; --page-max: 1200px;
   --branch: var(--ink);
 }
 @media (prefers-color-scheme: dark) {
@@ -53,6 +60,7 @@ a:hover { text-decoration: underline; }
 .level-menu a[aria-current="page"] { background: var(--branch); color: var(--on-branch); }
 
 .n { opacity: .7; font-weight: 400; }
+[aria-current="page"] .n, [aria-pressed="true"] .n { opacity: 1; }
 .chips { display: flex; flex-wrap: wrap; gap: var(--space-2); }
 .chip { display: inline-flex; gap: 6px; padding: 7px 13px; border: 1px solid var(--line); border-radius: var(--radius-pill); background: transparent; color: var(--ink); font: 500 14px/18px var(--font-body); cursor: pointer; }
 .chip:hover { text-decoration: none; border-color: var(--branch); }
@@ -69,16 +77,24 @@ a:hover { text-decoration: underline; }
 @keyframes biz-drift { 0%, 100% { transform: translate(0, 0) rotate(0); } 25% { transform: translate(-4%, -6%) rotate(3deg); } 50% { transform: translate(2%, 4%) rotate(-2deg); } 75% { transform: translate(6%, -3%) rotate(1deg); } }
 @media (prefers-reduced-motion: reduce) { .biz::before { animation: none; } }
 .biz__card { position: relative; z-index: 1; width: min(100%, 440px); display: flex; flex-direction: column; gap: var(--space-4); padding: var(--space-6); background: var(--surface-200); border: 1px solid var(--line); border-radius: var(--radius-lg); }
-.biz__name { margin: 0; font: 400 clamp(44px, 9vw, 64px)/1 var(--font-display); letter-spacing: -0.01em; }
+.biz__name { margin: 0; font: 400 clamp(2.5rem, 1.5rem + 5vw, 4rem)/1 var(--font-display); letter-spacing: -0.01em; }
 .biz__rule { height: 1px; margin: 0; border: 0; background: var(--line); }
-.biz__triad { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-2); margin: 0; padding: 0; list-style: none; font: 600 15px/20px var(--font-body); }
+.biz__triad { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-2); margin: 0; padding: 0; list-style: none; font: 600 1rem/1.5 var(--font-body); }
 .biz__triad li + li::before { content: "·"; color: var(--muted); margin-right: var(--space-2); }
 .biz__triad a[data-branch] { color: var(--branch); }
 .biz__home { font-weight: 600; font-size: 15px; }
-.biz__contact { font-size: 13px; line-height: 18px; color: var(--muted); user-select: all; }
+.biz__contact { align-self: flex-start; font-size: .9375rem; line-height: 1.5; color: var(--muted); user-select: all; }
 
 .biz--still::before { content: none; }
 .biz__tagline { margin: 0; color: var(--muted); font-size: 15px; line-height: 21px; }
+/* Phones: one link per line with a full-height tap row, centred. */
+@media (max-width: 479px) {
+  .biz__card { padding: var(--space-5); text-align: center; }
+  .biz__triad { flex-direction: column; align-items: stretch; gap: 0; }
+  .biz__triad li + li::before { content: none; }
+  .biz__triad a { display: block; padding-block: 10px; }
+  .biz__contact { align-self: center; padding-block: 10px; }
+}
 
 /* Entry cards */
 .card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(var(--card-min), 1fr)); gap: var(--space-4); }
@@ -135,6 +151,10 @@ a.album__artist:hover { color: var(--branch); }
 .prose h1, .prose h2 { font: 600 22px/30px var(--font-body); margin: var(--space-6) 0 var(--space-2); }
 .prose h3, .prose h4 { font: 600 18px/26px var(--font-body); margin: var(--space-5) 0 var(--space-2); }
 .prose p, .prose ul, .prose ol, .prose blockquote { margin: 0 0 var(--space-4); }
+.prose a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .15em; }
+.prose iframe { max-width: 100%; }
+/* Videos keep their shape as they shrink; SoundCloud players keep their set height. */
+.prose iframe[width][height]:not([width$="%"], [src*="soundcloud"]) { height: auto; aspect-ratio: 16 / 9; }
 .prose img { max-width: 100%; height: auto; border-radius: var(--radius-sm); }
 .prose blockquote { padding-left: var(--space-4); border-left: 2px solid var(--branch); color: var(--muted); }
 .prose code { font-size: .9em; padding: 1px 4px; border-radius: var(--radius-sm); background: var(--surface-300); }
